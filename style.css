@@ -1,0 +1,213 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+html,body,[class*="css"]{
+
+font-family:Poppins,sans-serif;
+
+}
+
+/* Background */
+
+.stApp{
+
+background-image:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba");
+
+background-size:cover;
+
+background-position:center;
+
+background-attachment:fixed;
+
+}
+
+/* Remove Streamlit Header */
+
+header{
+
+visibility:hidden;
+
+}
+
+footer{
+
+visibility:hidden;
+
+}
+
+/* Hero */
+
+.hero{
+
+background:rgba(0,0,0,0.60);
+
+backdrop-filter:blur(12px);
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+box-shadow:0px 8px 30px rgba(0,0,0,.5);
+
+}
+
+.hero h1{
+
+font-size:65px;
+
+color:#ff3d3d;
+
+margin-bottom:10px;
+
+font-weight:700;
+
+}
+
+.hero p{
+
+font-size:24px;
+
+color:white;
+
+}
+
+/* Select Box */
+
+label{
+
+font-size:22px !important;
+
+font-weight:600;
+
+color:white !important;
+
+}
+
+div[data-baseweb="select"]{
+
+background:rgba(255,255,255,.12);
+
+border-radius:15px;
+
+}
+
+/* Button */
+
+.stButton>button{
+
+width:100%;
+
+height:60px;
+
+font-size:22px;
+
+font-weight:bold;
+
+border:none;
+
+border-radius:15px;
+
+background:linear-gradient(90deg,#ff416c,#ff4b2b);
+
+color:white;
+
+transition:.4s;
+
+}
+
+.stButton>button:hover{
+
+transform:scale(1.05);
+
+box-shadow:0px 8px 25px rgba(255,0,0,.5);
+
+}
+
+/* Cards */
+
+.movie-card{
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+padding:15px;
+
+border-radius:20px;
+
+text-align:center;
+
+margin-top:20px;
+
+transition:.5s;
+
+animation:fadeUp .8s;
+
+}
+
+.movie-card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0px 15px 40px rgba(255,0,0,.45);
+
+}
+
+/* Poster */
+
+.poster{
+
+width:100%;
+
+border-radius:15px;
+
+margin-bottom:12px;
+
+}
+
+/* Movie Name */
+
+.movie-card h4{
+
+color:white;
+
+font-size:18px;
+
+}
+
+/* Footer */
+
+.footer{
+
+text-align:center;
+
+font-size:18px;
+
+color:white;
+
+padding:20px;
+
+}
+
+/* Animation */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+
+transform:translateY(50px);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
