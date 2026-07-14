@@ -15,7 +15,11 @@ st.set_page_config(
 
 # ---------------- Load Data ---------------- #
 
-movies = pickle.load(open("movie_list.pkl", "rb"))
+try:
+    movies = pickle.load(open("movie_list.pkl", "rb"))
+except Exception as e:
+    st.error(f"Error loading movie_list.pkl: {e}")
+    st.stop()
 
 # ---------------- CSS ---------------- #
 
